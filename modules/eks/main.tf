@@ -56,8 +56,3 @@ resource "aws_eks_node_group" "node_group" {
 # 	cluster_name = aws_eks_cluster.eks.name
 # 	node_group_name = "eks-node-group"
 # }
-
-variable "cluster_role_arn" {}
-variable "node_role_arn" {}
-variable "subnet_ids" { type = list(string) }
-variable "cluster_sg_id" {}

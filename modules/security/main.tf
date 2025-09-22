@@ -22,5 +22,3 @@ resource "aws_security_group" "eks_cluster_sg" {
 		Name = "eks-cluster-sg"
 	}
 }
-
-variable "vpc_id" {}
