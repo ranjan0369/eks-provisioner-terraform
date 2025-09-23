@@ -1,5 +1,5 @@
 
-# eks-provisioner-terraform
+# EKS-Provisioner-Terraform
 
 This repository contains Terraform modules and root configuration to provision an AWS VPC and an Amazon EKS cluster along with the minimum IAM and security resources required to run Kubernetes workloads. The layout separates responsibilities into small, focused modules so you can reuse them in other projects or extend them independently.
 

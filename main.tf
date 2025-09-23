@@ -1,10 +1,4 @@
 terraform {
-  backend "s3" {
-    bucket  = "terraform-staging-state-file369"
-    key     = "eks/terraform.tfstate"
-    region  = "us-east-1"
-    encrypt = true
-  }
   required_version = ">= 1.3.0"
   required_providers {
     aws = {
@@ -57,6 +51,7 @@ module "security" {
 
 module "eks" {
   source           = "./modules/eks"
+  env_name         = "dev"
   cluster_role_arn = module.iam.eks_cluster_role_arn
   node_role_arn    = module.iam.eks_node_role_arn
   subnet_ids       = module.vpc.eks_subnet_ids
