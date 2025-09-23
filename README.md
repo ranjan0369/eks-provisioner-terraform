@@ -5,9 +5,9 @@ This repository contains Terraform modules and root configuration to provision a
 
 Key points:
 
-- Purpose: provide a repeatable, modular Terraform configuration to create a VPC, subnets, IAM roles/policies, and the EKS cluster resources needed to bootstrap a production-like cluster.
-- Scope: this repository focuses on networking, IAM, security configuration and EKS provisioning.
-- Structure: core modules live under `modules/` and are intentionally small and opinionated so you can plug the module code into other repositories.
+- **Purpose:** provide a repeatable, modular Terraform configuration to create a VPC, subnets, IAM roles/policies, and the EKS cluster resources needed to bootstrap a production-like cluster.
+- **Scope:** this repository focuses on networking, IAM, security configuration and EKS provisioning.
+- **Structure:** core modules live under `modules/` and are intentionally small and opinionated so you can plug the module code into other repositories.
 
 This README gives a high-level overview and usage guidance. For detailed per-module documentation see the `modules/<module>/README.md` files.
 
