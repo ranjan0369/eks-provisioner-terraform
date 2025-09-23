@@ -19,7 +19,6 @@ This README gives a high-level overview and usage guidance. For detailed per-mod
 	- `iam/` — IAM roles, policies and instance profile resources used by EKS and worker nodes
 	- `security/` — Security groups and related rules for cluster communication
 	- `vpc/` — VPC, subnets, route tables and internet gateway
-- `mongodb/` — Helm chart for MongoDB (kept for reference; not part of Terraform provisioning here)
 
 ## Prerequisites
 
@@ -48,7 +47,7 @@ terraform plan
 terraform apply
 ```
 
-After `apply` completes, the EKS cluster will be provisioned along with networking and basic IAM/security resources. There may be additional post-setup tasks (e.g., installing Helm charts or configuring kubeconfig) documented in `post-eks-setup.tf` or the module READMEs.
+After `apply` completes, the EKS cluster will be provisioned along with networking and basic IAM/security resources. There may be additional post-setup tasks (e.g., installing Helm charts or configuring kubeconfig) documented in `post_eks_setup.tf` or the module READMEs.
 
 ## Module design principles
 
