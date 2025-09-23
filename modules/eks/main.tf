@@ -1,5 +1,5 @@
 resource "aws_eks_cluster" "eks" {
-	name     = "my-eks-cluster"
+	name     = "${var.env_name}-eks-cluster"
 	role_arn = var.cluster_role_arn
 
 	vpc_config {
@@ -8,7 +8,7 @@ resource "aws_eks_cluster" "eks" {
 	}
 
 	tags = {
-		Name = "my-eks-cluster"
+		Name = "${var.env_name}-eks-cluster"
 	}
 }
 

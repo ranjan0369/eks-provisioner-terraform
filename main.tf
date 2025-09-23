@@ -11,7 +11,7 @@ terraform {
     }
     kubernetes = {
       source  = "hashicorp/kubernetes"
-      version = ">= 2.0"
+      version = ">= 2.17.0"
     }
   }
 }
@@ -22,19 +22,19 @@ provider "aws" {
 
 provider "helm" {
   kubernetes = {
-    config_path            = "~/.kube/ranjan-devops-kubeconfig"
+    config_path            = "~/.kube/brand-new-kubeconfig"
     host                   = module.eks.cluster_endpoint
     cluster_ca_certificate = base64decode(module.eks.cluster_certificate_authority_data)
     # token                  = module.eks.cluster_token
   }
 }
 
-# provider "kubernetes" {
-#   config_path            = "~/.kube/ranjan-devops-kubeconfig"
-#   host                   = module.eks.cluster_endpoint
-#   cluster_ca_certificate = base64decode(module.eks.cluster_certificate_authority_data)
-#   # token                  = module.eks.cluster_token
-# }
+provider "kubernetes" {
+  config_path            = "~/.kube/brand-new-kubeconfig"
+  host                   = module.eks.cluster_endpoint
+  cluster_ca_certificate = base64decode(module.eks.cluster_certificate_authority_data)
+  # token                  = module.eks.cluster_token
+}
 
 module "vpc" {
   source = "./modules/vpc"
